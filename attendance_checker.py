@@ -16,7 +16,7 @@ def calculate_attendance(total_classes, attended_classes):
     return attendance_percentage
 
 
-def display_result(student_name, attendance_percentage):
+def display_result(student_name, course_name, attendance_percentage):
     """Display the attendance percentage and exam eligibility."""
     print("\n----------------------------------------")
     print(f"Student Name: {student_name}")
@@ -37,6 +37,7 @@ def main():
 
     try:
         student_name = get_student_name()
+        course_name = input("Enter student course: ").strip()
         total_classes = int(input("Enter total classes held: "))
         attended_classes = int(input("Enter classes attended: "))
 
